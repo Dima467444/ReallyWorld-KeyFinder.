@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "reallyworld_keyfinder",
+  "version": "${version}",
+  "name": "ReallyWorld KeyFinder",
+  "description": "Client-side helper prototype for highlighting accessible item data.",
+  "authors": ["Dima467444"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.keyfinder.KeyFinderClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
